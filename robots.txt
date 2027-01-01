@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tailnuapp.github.io/sitemap.xml
